@@ -295,7 +295,17 @@ record = "Brand::elements#9"
 axis = "derived"
 
 [[closed]]
+kappa = "e1d44619b9ad938d5f89edde72f31d16592b4214d2316329fd587dfc2fba7c88"
+record = "Brand::elements#9"
+axis = "derived"
+
+[[closed]]
 kappa = "14c2146ca0c187638719e014b885968f227427d9ae829447ee8dd8ef8b16e0b4"
+record = "Brand::elements#9"
+axis = "meant"
+
+[[closed]]
+kappa = "96b0bf6c64725650406889d588038c6a04dc9307372856e623a7b2babf66a4b3"
 record = "Brand::elements#9"
 axis = "meant"
 
@@ -800,6 +810,11 @@ record = "Catalog::sections#1"
 axis = "derived"
 
 [[closed]]
+kappa = "e99481d69770032c35d6c8e1253f37aa99dd9949a119095f3407392b2397ec95"
+record = "Catalog::sections#1"
+axis = "derived"
+
+[[closed]]
 kappa = "ebfd67e66427eeb979fb568bd743e951de343b075be1ad4d57de29c63d117152"
 record = "Catalog::sections#1"
 axis = "derived"
@@ -866,6 +881,11 @@ axis = "meant"
 
 [[closed]]
 kappa = "1bae6115d8a579e10772a8b01d079c2e2a2d34a1acdb5fcea94858721815acb1"
+record = "Catalog::subject"
+axis = "meant"
+
+[[closed]]
+kappa = "1f2ed625a24560bbaaa206084a8d3aeb0ee7f7adc643989669f39999da965290"
 record = "Catalog::subject"
 axis = "meant"
 
@@ -2087,13 +2107,13 @@ axis = "meant"
 reason = "no theorem states anything about it (ISO/IEC/IEEE 29148 verification)"
 
 [[residue]]
-kappa = "c7927f053bf7aae9197909cbe8bda997ee59289804ded3e662769b79e5b58238"
+kappa = "c2c4f4bfabde17b3bc3313da6ae33c6695395fa775e9b9157a6397020c950290"
 record = "Brand::authority"
 axis = "derived"
 reason = "no derivation names it (prov:wasDerivedFrom)"
 
 [[residue]]
-kappa = "d8e83b1b4b1c14420850f05eac62feb06d9592da0a095d75663c995a0be26c83"
+kappa = "3ca93ca50808dcce9bbb42972763d9dbc5fca6f21fceae2f7403f792d75cb725"
 record = "Brand::authority"
 axis = "meant"
 reason = "no theorem states anything about it (ISO/IEC/IEEE 29148 verification)"
@@ -103319,7 +103339,7 @@ axis = "meant"
 reason = "no theorem states anything about it (ISO/IEC/IEEE 29148 verification)"
 
 [[residue]]
-kappa = "62d4bedd859a6b05ef445b55be9515a9e550e2ee4a41ef0473d5474d66e26215"
+kappa = "7d9b9a0ad7a3614f770a60c77d507c126fe39445715485017a77f09bd84c5b85"
 record = "Catalog::sections#1"
 axis = "meant"
 reason = "no theorem states anything about it (ISO/IEC/IEEE 29148 verification)"
@@ -103343,7 +103363,7 @@ axis = "meant"
 reason = "no theorem states anything about it (ISO/IEC/IEEE 29148 verification)"
 
 [[residue]]
-kappa = "d77871f6f35ab57fb5a11b8b4991352963e5cb772ab2b6ce8fca7345caa7d09e"
+kappa = "cbd8f3bdedd4fef1e243cee45f7cc27d93fa1371f97a0f37c60a32b2db86b526"
 record = "Catalog::subject"
 axis = "derived"
 reason = "no derivation names it (prov:wasDerivedFrom)"
