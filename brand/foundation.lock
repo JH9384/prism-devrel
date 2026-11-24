@@ -3,12 +3,12 @@
   "about": "uor.foundation, the brand authority of every brand and design facet: these files, copied byte for byte into brand/foundation/ (scripts/experience/authority.py).",
   "source": {
     "repository": "UOR-Foundation/website",
-    "commit": "3e68e3a6725d81e9e58caeff884d7055af8e8c58"
+    "commit": "e872b03f19764afbc159136146f91992536c3185"
   },
   "files": [
     {
       "path": "index.html",
-      "sha256": "6412e5766d86465124aa5f306fbab72fa085ae53193383f7359a0595753c849f"
+      "sha256": "ed46d2f59ef500cf6abda03731a135d2c604204bcce7ac4c7f38d8f3610d100b"
     },
     {
       "path": "src/index.css",

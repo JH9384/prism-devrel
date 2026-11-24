@@ -835,6 +835,11 @@ record = "Catalog::sections#1"
 axis = "derived"
 
 [[closed]]
+kappa = "ed33ed061cf541c95ff2131fc89bc60afcc5274c5ba03df370720f7185441622"
+record = "Catalog::sections#1"
+axis = "derived"
+
+[[closed]]
 kappa = "ee90b6058a60df677697edc41bc65bf62363b363767f6fa424e31e3b4e7374ac"
 record = "Catalog::sections#1"
 axis = "derived"
@@ -1091,6 +1096,11 @@ axis = "meant"
 
 [[closed]]
 kappa = "d05660698978682ef5212d6cfea8d985750def9ab8f59b73fa5ba2bcfa53e7e4"
+record = "Catalog::subject"
+axis = "meant"
+
+[[closed]]
+kappa = "db4eca165851d9d15e78fde8162c1dbb4898f63d9ca82daadd705cd05efb864e"
 record = "Catalog::subject"
 axis = "meant"
 
@@ -2137,13 +2147,13 @@ axis = "meant"
 reason = "no theorem states anything about it (ISO/IEC/IEEE 29148 verification)"
 
 [[residue]]
-kappa = "216eefbd7572f26be5a4d127cb21e9605f3d0c02a61ae92f1a97d45aca7ec0f5"
+kappa = "2aac15de5050a05eab60b41e6cb7c82b823fbfc97cc6a3402c76a91c11389722"
 record = "Brand::authority"
 axis = "derived"
 reason = "no derivation names it (prov:wasDerivedFrom)"
 
 [[residue]]
-kappa = "705eb01539816a9c401fb745e7bbb960de2d7cf506d8409644812edf19c7c18b"
+kappa = "217b4b666053aca73587601b05789b744a7578a185726c0c614e4bbe573539eb"
 record = "Brand::authority"
 axis = "meant"
 reason = "no theorem states anything about it (ISO/IEC/IEEE 29148 verification)"
@@ -103369,7 +103379,7 @@ axis = "meant"
 reason = "no theorem states anything about it (ISO/IEC/IEEE 29148 verification)"
 
 [[residue]]
-kappa = "fbeb134957c22777a8653f831010469e8c2779ec2efbc23a774ab9e138c4edb1"
+kappa = "631112af370569f7adef7fa5c0438aa6734e95300b77089b18580c2d0624246d"
 record = "Catalog::sections#1"
 axis = "meant"
 reason = "no theorem states anything about it (ISO/IEC/IEEE 29148 verification)"
@@ -103393,7 +103403,7 @@ axis = "meant"
 reason = "no theorem states anything about it (ISO/IEC/IEEE 29148 verification)"
 
 [[residue]]
-kappa = "60851298d487c158ecbede4af87cdda0a2caff291a9ec2db02e6fe37615e11ff"
+kappa = "600f463e8212e7778ac7c80e1f2977c7fba6d410534383bb115b44fcbe57214a"
 record = "Catalog::subject"
 axis = "derived"
 reason = "no derivation names it (prov:wasDerivedFrom)"
